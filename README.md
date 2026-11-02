@@ -1,9 +1,8 @@
-## Hello there 👋
-<!-- General Kenobi -->
 I'm Isik, from the Isik's Tech YouTube channel and PCB store, also known as xbst_ on some platforms (like Discord). 
-- I create open source mods and PCBs for 3D printers and other related hobbies. I publish these projects on GitHub.
+- I create open-source and other PCBs for 3D printers and other related hobbies.
+- I create open-source software, like documentation tools for electronics.
 - I'm a 3D printing YouTuber, with many tutorials, reviews, mods and more available on [YouTube](https://youtube.com/@IsiksTech).
-- I've contributed to other projects as well, by writing guides, creating mods, contributing to manuals and more.
+- I contribute to other projects as well, by writing guides, creating mods, contributing to manuals and more.
 
 ## PCB Documentation
 You can find the docs for my PCBs here: [https://docs.isiks.tech/](https://docs.isiks.tech/)
