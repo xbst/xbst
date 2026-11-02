@@ -166,6 +166,10 @@ You can find the docs for my tools: [https://doctools.isiks.tech/](https://docto
       <th colspan="3" style="font-size: 24px">3DStep</th>
     </tr>
     <tr>
+      <td width="50%" colspan="3"><img src="https://doctools.isiks.tech/assets/pinconnect/theme-midnight-dark.webp"></td>
+      <td width="50%" colspan="3"><img src="https://doctools.isiks.tech/assets/3dstep/theme-midnight-dark.webp"></td>
+    </tr>
+    <tr>
       <td width="50%" colspan="3">PinConnect turns a photo of a circuit board into an interactive pinout: hover or tap a connector to see its pinout. Make one in the browser or render it from a config on the command line.</td>
       <td width="50%" colspan="3">3DStep turns a CAD assembly into step-by-step interactive 3D assembly instructions. Build them in the browser from a STEP file or render them from a project file on the command line.</td>
     </tr>
