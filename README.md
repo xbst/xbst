@@ -159,11 +159,47 @@ You can find the docs for my PCBs here: [https://docs.isiks.tech/](https://docs.
 
 ## My open-source documentation tools
 You can find the docs for my tools: [https://doctools.isiks.tech/](https://doctools.isiks.tech/)
+<table>
+  <tbody>
+    <tr>
+      <th colspan="3" style="font-size: 24px">PinConnect</th>
+      <th colspan="3" style="font-size: 24px">3DStep</th>
+    </tr>
+    <tr>
+      <td width="50%" colspan="3">PinConnect turns a photo of a circuit board into an interactive pinout: hover or tap a connector to see its pinout. Make one in the browser or render it from a config on the command line.</td>
+      <td width="50%" colspan="3">3DStep turns a CAD assembly into step-by-step interactive 3D assembly instructions. Build them in the browser from a STEP file or render them from a project file on the command line.</td>
+    </tr>
+    <tr>
+      <th width="16.66%"><a href="https://pinconnect.isiks.tech/">Designer</a></th>
+      <th width="16.66%"><a href="https://doctools.isiks.tech/pinconnect">Docs</a></th>
+      <th width="16.66%"><a href="https://github.com/xbst/PinConnect">Repo</a></th>
+      <th width="16.66%"><a href="https://3dstep.isiks.tech/">Designer</a></th>
+      <th width="16.66%"><a href="https://doctools.isiks.tech/3dstep">Docs</a></th>
+      <th width="16.66%"><a href="https://github.com/xbst/3DStep">Repo</a></th>
+    </tr>
+    <tr>
+      <th colspan="3" style="font-size: 24px">md-iframe</th>
+      <th colspan="3" style="font-size: 24px"></th>
+    </tr>
+    <tr>
+      <td width="50%" colspan="3">A Python-Markdown extension for MkDocs and Zensical sites. It turns an image-style tag into an <iframe> that sizes itself to the page inside it and shows a visible error when the file is missing. Supports syncing dark/light mode and automatic resizing.</td>
+      <td width="50%" colspan="3"></td>
+    </tr>
+    <tr>
+      <th width="16.66%"></th>
+      <th width="16.66%"><a href="https://doctools.isiks.tech/md-iframe">Docs</a></th>
+      <th width="16.66%"><a href="https://github.com/xbst/md-iframe">Repo</a></th>
+      <th width="16.66%"></th>
+      <th width="16.66%"></th>
+      <th width="16.66%"></th>
+    </tr>
+  </tbody>
+</table>
 
 ## My YouTube channel
 I'm a 3D printing YouTuber, with many tutorials, reviews, mods and more available on [YouTube](https://youtube.com/@IsiksTech).
 
+## Support my open source work
 ![GitHub Stats Card](https://ghstats.dev/api/card?username=xbst&hide_title=true&hide=issues%2Chours%2Cstreak%2Cweek%2Cactive_day%2Ctrend%2Cavg%2Ccontributions)
 
-## Support my open source work
 [![Github Sponsors](https://img.shields.io/github/sponsors/xbst?style=for-the-badge&logo=github)](https://github.com/sponsors/xbst) [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/isikstech) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/xbstllc)
