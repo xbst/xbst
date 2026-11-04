@@ -204,6 +204,4 @@ You can find the docs for my tools: [https://doctools.isiks.tech/](https://docto
 I'm a 3D printing YouTuber, with many tutorials, reviews, mods and more available on [YouTube](https://youtube.com/@IsiksTech).
 
 ## Support my open source work
-![GitHub Stats Card](https://ghstats.dev/api/card?username=xbst&hide_title=true&hide=issues%2Chours%2Cstreak%2Cweek%2Cactive_day%2Ctrend%2Cavg%2Ccontributions)
-
 [![Github Sponsors](https://img.shields.io/github/sponsors/xbst?style=for-the-badge&logo=github)](https://github.com/sponsors/xbst) [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/isikstech) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/xbstllc)
