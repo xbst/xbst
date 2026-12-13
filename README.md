@@ -182,20 +182,20 @@ You can find the docs for my tools: [https://doctools.isiks.tech/](https://docto
       <th width="16.66%"><a href="https://github.com/xbst/3DStep">Repo</a></th>
     </tr>
     <tr>
+      <th colspan="3" style="font-size: 24px">WebFlash</th>
       <th colspan="3" style="font-size: 24px">md-iframe</th>
-      <th colspan="3" style="font-size: 24px"></th>
     </tr>
     <tr>
+      <td width="50%" colspan="3">Configure, compile and flashe Klipper, Kalico and Katapult in your browser, or generate embeddable htmls pre-configured to build firmware for your board, with WebFlash.</td>
       <td width="50%" colspan="3">A Python-Markdown extension for MkDocs and Zensical sites. It turns an image-style tag into an <iframe> that sizes itself to the page inside it and shows a visible error when the file is missing. Supports syncing dark/light mode and automatic resizing.</td>
-      <td width="50%" colspan="3"></td>
     </tr>
     <tr>
+      <th width="16.66%"><a href="https://webflash.isiks.tech/">WebFlash</a></th>
+      <th width="16.66%"><a href="https://doctools.isiks.tech/webflash">Docs</a></th>
+      <th width="16.66%"><a href="https://github.com/xbst/webflash">Repo</a></th>
       <th width="16.66%"></th>
       <th width="16.66%"><a href="https://doctools.isiks.tech/md-iframe">Docs</a></th>
       <th width="16.66%"><a href="https://github.com/xbst/md-iframe">Repo</a></th>
-      <th width="16.66%"></th>
-      <th width="16.66%"></th>
-      <th width="16.66%"></th>
     </tr>
   </tbody>
 </table>
